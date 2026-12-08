@@ -1,5 +1,21 @@
 {
   "@@locale": "en",
   "appName": "Hafiz",
-  "dbReady": "Encrypted vault ready"
+  "dbReady": "Encrypted vault ready",
+  "navHome": "Home",
+  "navSubs": "Subs",
+  "navCalendar": "Calendar",
+  "navBudget": "Budget",
+  "navReports": "Reports",
+  "titleHome": "Home",
+  "titleSubscriptions": "Subscriptions",
+  "titleCalendar": "Calendar",
+  "titleBudget": "Budget",
+  "titleReports": "Reports",
+  "comingSoonTitle": "Coming soon",
+  "comingSoonMessage": "This screen is built in an upcoming batch.",
+  "loading": "Loading…",
+  "errorTitle": "Something went wrong",
+  "errorMessage": "Please try again.",
+  "retry": "Retry"
 }

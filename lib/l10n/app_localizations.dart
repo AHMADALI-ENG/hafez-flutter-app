@@ -105,6 +105,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Encrypted vault ready'**
   String get dbReady;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navSubs.
+  ///
+  /// In en, this message translates to:
+  /// **'Subs'**
+  String get navSubs;
+
+  /// No description provided for @navCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar'**
+  String get navCalendar;
+
+  /// No description provided for @navBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget'**
+  String get navBudget;
+
+  /// No description provided for @navReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Reports'**
+  String get navReports;
+
+  /// No description provided for @titleHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get titleHome;
+
+  /// No description provided for @titleSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscriptions'**
+  String get titleSubscriptions;
+
+  /// No description provided for @titleCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar'**
+  String get titleCalendar;
+
+  /// No description provided for @titleBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget'**
+  String get titleBudget;
+
+  /// No description provided for @titleReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Reports'**
+  String get titleReports;
+
+  /// No description provided for @comingSoonTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get comingSoonTitle;
+
+  /// No description provided for @comingSoonMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'This screen is built in an upcoming batch.'**
+  String get comingSoonMessage;
+
+  /// No description provided for @loading.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading…'**
+  String get loading;
+
+  /// No description provided for @errorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong'**
+  String get errorTitle;
+
+  /// No description provided for @errorMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Please try again.'**
+  String get errorMessage;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retry;
 }
 
 class _AppLocalizationsDelegate
