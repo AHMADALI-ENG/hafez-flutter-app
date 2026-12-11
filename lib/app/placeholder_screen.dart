@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/theme/app_spacing.dart';
 import '../core/widgets/widgets.dart';
 import '../l10n/app_localizations.dart';
 
@@ -9,14 +10,19 @@ class FeaturePlaceholderScreen extends StatelessWidget {
     super.key,
     required this.title,
     required this.icon,
+    this.action,
   });
 
   final String title;
   final IconData icon;
 
+  /// Optional temporary entry point (e.g. Security on Home until Settings exists).
+  final Widget? action;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final extra = action;
     return Scaffold(
       body: SafeArea(
         child: Column(
@@ -29,6 +35,11 @@ class FeaturePlaceholderScreen extends StatelessWidget {
                 message: l10n.comingSoonMessage,
               ),
             ),
+            if (extra != null)
+              Padding(
+                padding: const EdgeInsets.all(Gaps.pageMargin),
+                child: extra,
+              ),
           ],
         ),
       ),
