@@ -705,6 +705,402 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Restoring from a backup will be available in a later update.'**
   String get restoreBackupSoon;
+
+  /// No description provided for @addSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Subscription'**
+  String get addSubscription;
+
+  /// No description provided for @noSubscriptionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No subscriptions yet'**
+  String get noSubscriptionsTitle;
+
+  /// No description provided for @noSubscriptionsMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your first subscription to start tracking renewals and spending.'**
+  String get noSubscriptionsMessage;
+
+  /// No description provided for @noResultsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No results'**
+  String get noResultsTitle;
+
+  /// No description provided for @noResultsMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Try a different search or filter.'**
+  String get noResultsMessage;
+
+  /// No description provided for @noServiceResultsMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No ready-made service matches. You can add it as a custom subscription.'**
+  String get noServiceResultsMessage;
+
+  /// No description provided for @searchSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Search subscriptions'**
+  String get searchSubscriptions;
+
+  /// No description provided for @searchServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Search services'**
+  String get searchServices;
+
+  /// No description provided for @customSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom subscription'**
+  String get customSubscription;
+
+  /// No description provided for @filterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get filterAll;
+
+  /// No description provided for @statusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get statusActive;
+
+  /// No description provided for @statusPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get statusPaused;
+
+  /// No description provided for @statusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get statusCancelled;
+
+  /// No description provided for @statusExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get statusExpired;
+
+  /// No description provided for @cycleWeekly.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly'**
+  String get cycleWeekly;
+
+  /// No description provided for @cycleMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get cycleMonthly;
+
+  /// No description provided for @cycleQuarterly.
+  ///
+  /// In en, this message translates to:
+  /// **'Quarterly'**
+  String get cycleQuarterly;
+
+  /// No description provided for @cycleYearly.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly'**
+  String get cycleYearly;
+
+  /// No description provided for @renewsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Renews {date}'**
+  String renewsOn(String date);
+
+  /// No description provided for @newSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'New subscription'**
+  String get newSubscription;
+
+  /// No description provided for @editSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit subscription'**
+  String get editSubscription;
+
+  /// No description provided for @fieldServiceName.
+  ///
+  /// In en, this message translates to:
+  /// **'Service name'**
+  String get fieldServiceName;
+
+  /// No description provided for @fieldCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get fieldCategory;
+
+  /// No description provided for @fieldAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get fieldAmount;
+
+  /// No description provided for @fieldCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'Currency'**
+  String get fieldCurrency;
+
+  /// No description provided for @fieldBillingCycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Billing cycle'**
+  String get fieldBillingCycle;
+
+  /// No description provided for @fieldStartDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date'**
+  String get fieldStartDate;
+
+  /// No description provided for @fieldReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder'**
+  String get fieldReminder;
+
+  /// No description provided for @fieldPaymentMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment method'**
+  String get fieldPaymentMethod;
+
+  /// No description provided for @fieldCardLast4.
+  ///
+  /// In en, this message translates to:
+  /// **'Card last 4 digits (optional)'**
+  String get fieldCardLast4;
+
+  /// No description provided for @fieldNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get fieldNotes;
+
+  /// No description provided for @paymentMethodHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Visa, Apple Pay'**
+  String get paymentMethodHint;
+
+  /// No description provided for @last4Helper.
+  ///
+  /// In en, this message translates to:
+  /// **'Digits only. Never enter a full card number.'**
+  String get last4Helper;
+
+  /// No description provided for @sypAmountHint.
+  ///
+  /// In en, this message translates to:
+  /// **'In new Syrian pounds (without the two extra zeros).'**
+  String get sypAmountHint;
+
+  /// No description provided for @reminderNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No reminder'**
+  String get reminderNone;
+
+  /// No description provided for @reminderDaysBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, =1{1 day before} other{{days} days before}}'**
+  String reminderDaysBefore(int days);
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
+
+  /// No description provided for @saveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save. Please try again.'**
+  String get saveFailed;
+
+  /// No description provided for @subscriptionAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription added'**
+  String get subscriptionAdded;
+
+  /// No description provided for @subscriptionUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription updated'**
+  String get subscriptionUpdated;
+
+  /// No description provided for @errorRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'This field is required'**
+  String get errorRequired;
+
+  /// No description provided for @errorTooLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Too long'**
+  String get errorTooLong;
+
+  /// No description provided for @errorInvalidAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid amount'**
+  String get errorInvalidAmount;
+
+  /// No description provided for @errorTooManyDecimals.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many decimal places for this currency'**
+  String get errorTooManyDecimals;
+
+  /// No description provided for @errorMustBePositive.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount must be greater than zero'**
+  String get errorMustBePositive;
+
+  /// No description provided for @errorInvalidLast4.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter exactly 4 digits'**
+  String get errorInvalidLast4;
+
+  /// No description provided for @subscriptionDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription details'**
+  String get subscriptionDetails;
+
+  /// No description provided for @subscriptionNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription not found'**
+  String get subscriptionNotFound;
+
+  /// No description provided for @subscriptionNotFoundMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'It may have been deleted.'**
+  String get subscriptionNotFoundMessage;
+
+  /// No description provided for @nextRenewal.
+  ///
+  /// In en, this message translates to:
+  /// **'Next renewal'**
+  String get nextRenewal;
+
+  /// No description provided for @pause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get pause;
+
+  /// No description provided for @resume.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get resume;
+
+  /// No description provided for @reactivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Reactivate'**
+  String get reactivate;
+
+  /// No description provided for @cancelSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel subscription'**
+  String get cancelSubscription;
+
+  /// No description provided for @delete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get delete;
+
+  /// No description provided for @confirmPauseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause {name}?'**
+  String confirmPauseTitle(String name);
+
+  /// No description provided for @confirmPauseMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'It will not count in your totals or send reminders until you resume it.'**
+  String get confirmPauseMessage;
+
+  /// No description provided for @confirmCancelTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel {name}?'**
+  String confirmCancelTitle(String name);
+
+  /// No description provided for @confirmCancelMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'It is marked as cancelled and stays in your list, but it is no longer counted. This does not cancel it with the provider.'**
+  String get confirmCancelMessage;
+
+  /// No description provided for @confirmDeleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete {name}?'**
+  String confirmDeleteTitle(String name);
+
+  /// No description provided for @confirmDeleteMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'This removes it from your list. This cannot be undone.'**
+  String get confirmDeleteMessage;
+
+  /// No description provided for @upcomingRenewals.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming renewals'**
+  String get upcomingRenewals;
+
+  /// No description provided for @seeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get seeAll;
+
+  /// No description provided for @monthlyTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly total'**
+  String get monthlyTotal;
+
+  /// No description provided for @activeSubscriptionsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No active subscriptions} =1{1 active subscription} other{{count} active subscriptions}}'**
+  String activeSubscriptionsCount(int count);
+
+  /// No description provided for @excludedNoRate.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 subscription is not counted: no exchange rate set.} other{{count} subscriptions are not counted: no exchange rate set.}}'**
+  String excludedNoRate(int count);
 }
 
 class _AppLocalizationsDelegate

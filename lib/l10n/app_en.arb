@@ -128,5 +128,120 @@
         "type": "int"
       }
     }
+  },
+  "addSubscription": "Add Subscription",
+  "noSubscriptionsTitle": "No subscriptions yet",
+  "noSubscriptionsMessage": "Add your first subscription to start tracking renewals and spending.",
+  "noResultsTitle": "No results",
+  "noResultsMessage": "Try a different search or filter.",
+  "noServiceResultsMessage": "No ready-made service matches. You can add it as a custom subscription.",
+  "searchSubscriptions": "Search subscriptions",
+  "searchServices": "Search services",
+  "customSubscription": "Custom subscription",
+  "filterAll": "All",
+  "statusActive": "Active",
+  "statusPaused": "Paused",
+  "statusCancelled": "Cancelled",
+  "statusExpired": "Expired",
+  "cycleWeekly": "Weekly",
+  "cycleMonthly": "Monthly",
+  "cycleQuarterly": "Quarterly",
+  "cycleYearly": "Yearly",
+  "renewsOn": "Renews {date}",
+  "newSubscription": "New subscription",
+  "editSubscription": "Edit subscription",
+  "fieldServiceName": "Service name",
+  "fieldCategory": "Category",
+  "fieldAmount": "Amount",
+  "fieldCurrency": "Currency",
+  "fieldBillingCycle": "Billing cycle",
+  "fieldStartDate": "Start date",
+  "fieldReminder": "Reminder",
+  "fieldPaymentMethod": "Payment method",
+  "fieldCardLast4": "Card last 4 digits (optional)",
+  "fieldNotes": "Notes",
+  "paymentMethodHint": "e.g. Visa, Apple Pay",
+  "last4Helper": "Digits only. Never enter a full card number.",
+  "sypAmountHint": "In new Syrian pounds (without the two extra zeros).",
+  "reminderNone": "No reminder",
+  "reminderDaysBefore": "{days, plural, =1{1 day before} other{{days} days before}}",
+  "save": "Save",
+  "saveFailed": "Could not save. Please try again.",
+  "subscriptionAdded": "Subscription added",
+  "subscriptionUpdated": "Subscription updated",
+  "errorRequired": "This field is required",
+  "errorTooLong": "Too long",
+  "errorInvalidAmount": "Enter a valid amount",
+  "errorTooManyDecimals": "Too many decimal places for this currency",
+  "errorMustBePositive": "Amount must be greater than zero",
+  "errorInvalidLast4": "Enter exactly 4 digits",
+  "subscriptionDetails": "Subscription details",
+  "subscriptionNotFound": "Subscription not found",
+  "subscriptionNotFoundMessage": "It may have been deleted.",
+  "nextRenewal": "Next renewal",
+  "pause": "Pause",
+  "resume": "Resume",
+  "reactivate": "Reactivate",
+  "cancelSubscription": "Cancel subscription",
+  "delete": "Delete",
+  "confirmPauseTitle": "Pause {name}?",
+  "confirmPauseMessage": "It will not count in your totals or send reminders until you resume it.",
+  "confirmCancelTitle": "Cancel {name}?",
+  "confirmCancelMessage": "It is marked as cancelled and stays in your list, but it is no longer counted. This does not cancel it with the provider.",
+  "confirmDeleteTitle": "Delete {name}?",
+  "confirmDeleteMessage": "This removes it from your list. This cannot be undone.",
+  "upcomingRenewals": "Upcoming renewals",
+  "seeAll": "See all",
+  "monthlyTotal": "Monthly total",
+  "activeSubscriptionsCount": "{count, plural, =0{No active subscriptions} =1{1 active subscription} other{{count} active subscriptions}}",
+  "excludedNoRate": "{count, plural, =1{1 subscription is not counted: no exchange rate set.} other{{count} subscriptions are not counted: no exchange rate set.}}",
+  "@renewsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@reminderDaysBefore": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@confirmPauseTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@confirmCancelTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@confirmDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@activeSubscriptionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@excludedNoRate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

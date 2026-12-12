@@ -1,19 +1,25 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hafiz/app/router.dart';
 import 'package:hafiz/core/theme/app_theme.dart';
 import 'package:hafiz/core/widgets/widgets.dart';
 import 'package:hafiz/l10n/app_localizations.dart';
 
+import '../helpers/data_fakes.dart';
+
 Future<void> pumpRouterApp(WidgetTester tester) async {
   final router = createRouter();
   addTearDown(router.dispose);
   await tester.pumpWidget(
-    MaterialApp.router(
-      routerConfig: router,
-      theme: AppTheme.light,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
-      supportedLocales: AppLocalizations.supportedLocales,
+    ProviderScope(
+      overrides: dataOverrides(),
+      child: MaterialApp.router(
+        routerConfig: router,
+        theme: AppTheme.light,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+      ),
     ),
   );
   await tester.pumpAndSettle();

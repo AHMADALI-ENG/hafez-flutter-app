@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "key": "netflix",
+      "name": "Netflix",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "spotify",
+      "name": "Spotify",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "youtube_premium",
+      "name": "YouTube Premium",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "disney_plus",
+      "name": "Disney+",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "apple_tv",
+      "name": "Apple TV+",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "prime_video",
+      "name": "Amazon Prime",
+      "category": "cat_entertainment",
+      "cycle": "yearly"
+    },
+    {
+      "key": "max",
+      "name": "Max",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "shahid",
+      "name": "Shahid",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "osn_plus",
+      "name": "OSN+",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "anghami",
+      "name": "Anghami",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "apple_music",
+      "name": "Apple Music",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "playstation_plus",
+      "name": "PlayStation Plus",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "xbox_game_pass",
+      "name": "Xbox Game Pass",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "nintendo_online",
+      "name": "Nintendo Switch Online",
+      "category": "cat_entertainment",
+      "cycle": "yearly"
+    },
+    {
+      "key": "audible",
+      "name": "Audible",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "kindle_unlimited",
+      "name": "Kindle Unlimited",
+      "category": "cat_entertainment",
+      "cycle": "monthly"
+    },
+    {
+      "key": "icloud",
+      "name": "iCloud+",
+      "category": "cat_cloud",
+      "cycle": "monthly"
+    },
+    {
+      "key": "google_one",
+      "name": "Google One",
+      "category": "cat_cloud",
+      "cycle": "monthly"
+    },
+    {
+      "key": "dropbox",
+      "name": "Dropbox",
+      "category": "cat_cloud",
+      "cycle": "monthly"
+    },
+    {
+      "key": "onedrive",
+      "name": "OneDrive",
+      "category": "cat_cloud",
+      "cycle": "monthly"
+    },
+    {
+      "key": "chatgpt",
+      "name": "ChatGPT Plus",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "claude",
+      "name": "Claude Pro",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "microsoft_365",
+      "name": "Microsoft 365",
+      "category": "cat_productivity",
+      "cycle": "yearly"
+    },
+    {
+      "key": "adobe_cc",
+      "name": "Adobe Creative Cloud",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "canva",
+      "name": "Canva Pro",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "notion",
+      "name": "Notion",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "figma",
+      "name": "Figma",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "github_copilot",
+      "name": "GitHub Copilot",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "linkedin_premium",
+      "name": "LinkedIn Premium",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "telegram_premium",
+      "name": "Telegram Premium",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "x_premium",
+      "name": "X Premium",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "duolingo",
+      "name": "Duolingo",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "coursera",
+      "name": "Coursera Plus",
+      "category": "cat_productivity",
+      "cycle": "yearly"
+    },
+    {
+      "key": "nordvpn",
+      "name": "NordVPN",
+      "category": "cat_productivity",
+      "cycle": "yearly"
+    },
+    {
+      "key": "proton",
+      "name": "Proton",
+      "category": "cat_productivity",
+      "cycle": "monthly"
+    },
+    {
+      "key": "one_password",
+      "name": "1Password",
+      "category": "cat_productivity",
+      "cycle": "yearly"
+    },
+    {
+      "key": "gym",
+      "name": "Gym membership",
+      "category": "cat_health",
+      "cycle": "monthly"
+    },
+    {
+      "key": "fitness_app",
+      "name": "Fitness app",
+      "category": "cat_health",
+      "cycle": "monthly"
+    },
+    {
+      "key": "internet",
+      "name": "Internet",
+      "category": "cat_utilities",
+      "cycle": "monthly"
+    },
+    {
+      "key": "mobile_plan",
+      "name": "Mobile plan",
+      "category": "cat_utilities",
+      "cycle": "monthly"
+    },
+    {
+      "key": "electricity",
+      "name": "Electricity",
+      "category": "cat_utilities",
+      "cycle": "monthly"
+    },
+    {
+      "key": "generator",
+      "name": "Generator (ampere) subscription",
+      "category": "cat_utilities",
+      "cycle": "monthly"
+    }
+  ]
+}

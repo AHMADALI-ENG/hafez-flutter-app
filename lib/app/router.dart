@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -7,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../core/widgets/widgets.dart';
 import '../features/auth/presentation/create_account_screen.dart';
 import '../features/auth/presentation/sign_in_screen.dart';
+import '../features/home/presentation/home_screen.dart';
 import '../features/lock/domain/pin_flow_mode.dart';
 import '../features/lock/presentation/pin_flow_screen.dart';
 import '../features/lock/presentation/security_screen.dart';
@@ -15,6 +14,10 @@ import '../features/onboarding/presentation/onboarding_screen.dart';
 import '../features/onboarding/presentation/secure_prompt_screen.dart';
 import '../features/onboarding/presentation/splash_screen.dart';
 import '../features/onboarding/presentation/welcome_screen.dart';
+import '../features/subscriptions/presentation/add_subscription_screen.dart';
+import '../features/subscriptions/presentation/subscription_details_screen.dart';
+import '../features/subscriptions/presentation/subscription_form_screen.dart';
+import '../features/subscriptions/presentation/subscriptions_screen.dart';
 import '../l10n/app_localizations.dart';
 import 'app_shell.dart';
 import 'placeholder_screen.dart';
@@ -98,6 +101,23 @@ GoRouter createRouter({
         path: AppRoutes.security,
         builder: (context, state) => const SecurityScreen(),
       ),
+      GoRoute(
+        path: AppRoutes.addSubscription,
+        builder: (context, state) => const AddSubscriptionScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.subscriptionFormBase,
+        builder: (context, state) => SubscriptionFormScreen(
+          subscriptionId: state.uri.queryParameters['id'],
+          templateKey: state.uri.queryParameters['template'],
+        ),
+      ),
+      GoRoute(
+        path: '${AppRoutes.subscriptionBase}/:id',
+        builder: (context, state) => SubscriptionDetailsScreen(
+          subscriptionId: state.pathParameters['id'] ?? '',
+        ),
+      ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) =>
             AppShell(navigationShell: navigationShell),
@@ -106,22 +126,7 @@ GoRouter createRouter({
             routes: [
               GoRoute(
                 path: AppRoutes.home,
-                builder: (context, state) {
-                  final l10n = AppLocalizations.of(context);
-                  return FeaturePlaceholderScreen(
-                    title: l10n.titleHome,
-                    icon: Icons.home_rounded,
-                    // Temporary: Settings (which will hold this) comes later.
-                    action: HafizButton(
-                      label: l10n.securityTitle,
-                      icon: Icons.lock_outline,
-                      variant: HafizButtonVariant.tonal,
-                      expand: false,
-                      onPressed: () =>
-                          unawaited(context.push<void>(AppRoutes.security)),
-                    ),
-                  );
-                },
+                builder: (context, state) => const HomeScreen(),
               ),
             ],
           ),
@@ -129,10 +134,7 @@ GoRouter createRouter({
             routes: [
               GoRoute(
                 path: AppRoutes.subscriptions,
-                builder: (context, state) => FeaturePlaceholderScreen(
-                  title: AppLocalizations.of(context).titleSubscriptions,
-                  icon: Icons.subscriptions,
-                ),
+                builder: (context, state) => const SubscriptionsScreen(),
               ),
             ],
           ),

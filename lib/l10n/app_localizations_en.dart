@@ -334,4 +334,242 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get restoreBackupSoon =>
       'Restoring from a backup will be available in a later update.';
+
+  @override
+  String get addSubscription => 'Add Subscription';
+
+  @override
+  String get noSubscriptionsTitle => 'No subscriptions yet';
+
+  @override
+  String get noSubscriptionsMessage =>
+      'Add your first subscription to start tracking renewals and spending.';
+
+  @override
+  String get noResultsTitle => 'No results';
+
+  @override
+  String get noResultsMessage => 'Try a different search or filter.';
+
+  @override
+  String get noServiceResultsMessage =>
+      'No ready-made service matches. You can add it as a custom subscription.';
+
+  @override
+  String get searchSubscriptions => 'Search subscriptions';
+
+  @override
+  String get searchServices => 'Search services';
+
+  @override
+  String get customSubscription => 'Custom subscription';
+
+  @override
+  String get filterAll => 'All';
+
+  @override
+  String get statusActive => 'Active';
+
+  @override
+  String get statusPaused => 'Paused';
+
+  @override
+  String get statusCancelled => 'Cancelled';
+
+  @override
+  String get statusExpired => 'Expired';
+
+  @override
+  String get cycleWeekly => 'Weekly';
+
+  @override
+  String get cycleMonthly => 'Monthly';
+
+  @override
+  String get cycleQuarterly => 'Quarterly';
+
+  @override
+  String get cycleYearly => 'Yearly';
+
+  @override
+  String renewsOn(String date) {
+    return 'Renews $date';
+  }
+
+  @override
+  String get newSubscription => 'New subscription';
+
+  @override
+  String get editSubscription => 'Edit subscription';
+
+  @override
+  String get fieldServiceName => 'Service name';
+
+  @override
+  String get fieldCategory => 'Category';
+
+  @override
+  String get fieldAmount => 'Amount';
+
+  @override
+  String get fieldCurrency => 'Currency';
+
+  @override
+  String get fieldBillingCycle => 'Billing cycle';
+
+  @override
+  String get fieldStartDate => 'Start date';
+
+  @override
+  String get fieldReminder => 'Reminder';
+
+  @override
+  String get fieldPaymentMethod => 'Payment method';
+
+  @override
+  String get fieldCardLast4 => 'Card last 4 digits (optional)';
+
+  @override
+  String get fieldNotes => 'Notes';
+
+  @override
+  String get paymentMethodHint => 'e.g. Visa, Apple Pay';
+
+  @override
+  String get last4Helper => 'Digits only. Never enter a full card number.';
+
+  @override
+  String get sypAmountHint =>
+      'In new Syrian pounds (without the two extra zeros).';
+
+  @override
+  String get reminderNone => 'No reminder';
+
+  @override
+  String reminderDaysBefore(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: '$days days before',
+      one: '1 day before',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get saveFailed => 'Could not save. Please try again.';
+
+  @override
+  String get subscriptionAdded => 'Subscription added';
+
+  @override
+  String get subscriptionUpdated => 'Subscription updated';
+
+  @override
+  String get errorRequired => 'This field is required';
+
+  @override
+  String get errorTooLong => 'Too long';
+
+  @override
+  String get errorInvalidAmount => 'Enter a valid amount';
+
+  @override
+  String get errorTooManyDecimals =>
+      'Too many decimal places for this currency';
+
+  @override
+  String get errorMustBePositive => 'Amount must be greater than zero';
+
+  @override
+  String get errorInvalidLast4 => 'Enter exactly 4 digits';
+
+  @override
+  String get subscriptionDetails => 'Subscription details';
+
+  @override
+  String get subscriptionNotFound => 'Subscription not found';
+
+  @override
+  String get subscriptionNotFoundMessage => 'It may have been deleted.';
+
+  @override
+  String get nextRenewal => 'Next renewal';
+
+  @override
+  String get pause => 'Pause';
+
+  @override
+  String get resume => 'Resume';
+
+  @override
+  String get reactivate => 'Reactivate';
+
+  @override
+  String get cancelSubscription => 'Cancel subscription';
+
+  @override
+  String get delete => 'Delete';
+
+  @override
+  String confirmPauseTitle(String name) {
+    return 'Pause $name?';
+  }
+
+  @override
+  String get confirmPauseMessage =>
+      'It will not count in your totals or send reminders until you resume it.';
+
+  @override
+  String confirmCancelTitle(String name) {
+    return 'Cancel $name?';
+  }
+
+  @override
+  String get confirmCancelMessage =>
+      'It is marked as cancelled and stays in your list, but it is no longer counted. This does not cancel it with the provider.';
+
+  @override
+  String confirmDeleteTitle(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String get confirmDeleteMessage =>
+      'This removes it from your list. This cannot be undone.';
+
+  @override
+  String get upcomingRenewals => 'Upcoming renewals';
+
+  @override
+  String get seeAll => 'See all';
+
+  @override
+  String get monthlyTotal => 'Monthly total';
+
+  @override
+  String activeSubscriptionsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count active subscriptions',
+      one: '1 active subscription',
+      zero: 'No active subscriptions',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String excludedNoRate(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count subscriptions are not counted: no exchange rate set.',
+      one: '1 subscription is not counted: no exchange rate set.',
+    );
+    return '$_temp0';
+  }
 }

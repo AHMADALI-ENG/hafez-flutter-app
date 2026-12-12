@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hafiz/app/router.dart';
 import 'package:hafiz/core/security/pin_hasher.dart';
-import 'package:hafiz/core/settings/settings_repository.dart';
 import 'package:hafiz/core/theme/app_theme.dart';
 import 'package:hafiz/core/widgets/widgets.dart';
 import 'package:hafiz/features/lock/domain/pin_service.dart';
@@ -13,6 +12,7 @@ import 'package:hafiz/features/lock/presentation/lock_controller.dart';
 import 'package:hafiz/features/onboarding/presentation/onboarding_controller.dart';
 import 'package:hafiz/l10n/app_localizations.dart';
 
+import '../../helpers/data_fakes.dart';
 import '../../helpers/fakes.dart';
 
 class Harness {
@@ -32,7 +32,7 @@ Future<Harness> pumpRouter(
   final store = MemorySecretStore();
   final container = ProviderContainer(
     overrides: [
-      settingsRepositoryProvider.overrideWithValue(settings),
+      ...dataOverrides(settings: settings),
       onboardingDoneProvider
           .overrideWith(() => OnboardingController(onboardingDone)),
       secretStoreProvider.overrideWithValue(store),
