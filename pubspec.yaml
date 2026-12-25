@@ -20,7 +20,7 @@ dependencies:
   # Encrypted local database
   drift: ^2.20.0
   sqlite3: ^2.4.0
-  sqlcipher_flutter_libs: ^0.6.0
+  sqlcipher_flutter_libs: ^0.7.0+eol
   path_provider: ^2.1.0
   path: ^1.9.0
 
