@@ -10,16 +10,21 @@ class ScreenHeader extends StatelessWidget {
     super.key,
     required this.title,
     this.subtitle,
+    this.leading,
     this.actions = const <Widget>[],
   });
 
   final String title;
   final String? subtitle;
+
+  /// Shown before the title (e.g. a back arrow).
+  final Widget? leading;
   final List<Widget> actions;
 
   @override
   Widget build(BuildContext context) {
     final sub = subtitle;
+    final lead = leading;
     return Padding(
       padding: const EdgeInsets.fromLTRB(
         Gaps.pageMargin,
@@ -29,6 +34,7 @@ class ScreenHeader extends StatelessWidget {
       ),
       child: Row(
         children: [
+          if (lead != null) lead,
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

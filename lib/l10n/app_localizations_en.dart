@@ -572,4 +572,31 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get navSettings => 'Settings';
+
+  @override
+  String get titleSettings => 'Settings';
+
+  @override
+  String get appearance => 'Appearance';
+
+  @override
+  String get themeLight => 'Light';
+
+  @override
+  String get themeDark => 'Dark';
+
+  @override
+  String get themeSystem => 'System';
+
+  @override
+  String get securityRowSubtitle => 'App lock, PIN and biometrics';
+
+  @override
+  String get moreSettingsSoon => 'More settings arrive in upcoming updates.';
+
+  @override
+  String get reportsCardSubtitle => 'See where your money goes';
 }

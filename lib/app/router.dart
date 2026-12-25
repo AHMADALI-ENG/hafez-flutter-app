@@ -10,6 +10,7 @@ import '../features/lock/domain/pin_flow_mode.dart';
 import '../features/lock/presentation/pin_flow_screen.dart';
 import '../features/lock/presentation/security_screen.dart';
 import '../features/onboarding/presentation/onboarding_controller.dart';
+import '../features/settings/presentation/settings_screen.dart';
 import '../features/onboarding/presentation/onboarding_screen.dart';
 import '../features/onboarding/presentation/secure_prompt_screen.dart';
 import '../features/onboarding/presentation/splash_screen.dart';
@@ -118,6 +119,14 @@ GoRouter createRouter({
           subscriptionId: state.pathParameters['id'] ?? '',
         ),
       ),
+      GoRoute(
+        path: AppRoutes.reports,
+        builder: (context, state) => FeaturePlaceholderScreen(
+          title: AppLocalizations.of(context).titleReports,
+          icon: Icons.pie_chart,
+          showAppBar: true,
+        ),
+      ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) =>
             AppShell(navigationShell: navigationShell),
@@ -163,11 +172,8 @@ GoRouter createRouter({
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.reports,
-                builder: (context, state) => FeaturePlaceholderScreen(
-                  title: AppLocalizations.of(context).titleReports,
-                  icon: Icons.pie_chart,
-                ),
+                path: AppRoutes.settings,
+                builder: (context, state) => const SettingsScreen(),
               ),
             ],
           ),

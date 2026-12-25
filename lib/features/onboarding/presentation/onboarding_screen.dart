@@ -32,9 +32,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   bool get _isLast => _index == _pageCount - 1;
 
+  void _openWelcome() => unawaited(context.push<void>(AppRoutes.welcome));
+
   void _next() {
     if (_isLast) {
-      context.go(AppRoutes.welcome);
+      _openWelcome();
       return;
     }
     unawaited(
@@ -45,7 +47,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
+  /// Previous page; from the first page, back to the previous screen.
   void _back() {
+    if (_index == 0) {
+      context.pop();
+      return;
+    }
     unawaited(
       _controller.previousPage(
         duration: Motion.surfaceEnter,
@@ -58,7 +65,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
 
-    return Scaffold(
+    return PopScope(
+      canPop: _index == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _back();
+      },
+      child: Scaffold(
       body: SafeArea(
         child: Column(
           children: [
@@ -68,7 +80,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 children: [
                   SizedBox(
                     width: 48,
-                    child: _index > 0
+                    child: (_index > 0 || context.canPop())
                         ? IconButton(
                             onPressed: _back,
                             icon: const Icon(Icons.arrow_back),
@@ -86,7 +98,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     ),
                   ),
                   TextButton(
-                    onPressed: () => context.go(AppRoutes.welcome),
+                    onPressed: _openWelcome,
                     child: Text(l10n.skip),
                   ),
                 ],
@@ -137,6 +149,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           ],
         ),
       ),
+    ),
     );
   }
 }

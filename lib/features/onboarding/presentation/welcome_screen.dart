@@ -19,6 +19,7 @@ class WelcomeScreen extends StatelessWidget {
     final cs = context.colors;
 
     return Scaffold(
+      appBar: AppBar(),
       body: SafeArea(
         child: Column(
           children: [
@@ -76,7 +77,8 @@ class WelcomeScreen extends StatelessWidget {
                   HafizButton(
                     label: l10n.continueAsGuest,
                     icon: Icons.person_outline,
-                    onPressed: () => context.go(AppRoutes.securePrompt),
+                    onPressed: () =>
+                        unawaited(context.push<void>(AppRoutes.securePrompt)),
                   ),
                   const SizedBox(height: Gaps.sm),
                   HafizButton(

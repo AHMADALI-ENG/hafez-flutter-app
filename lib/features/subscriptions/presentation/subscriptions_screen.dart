@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../app/routes.dart';
+import '../../../app/tab_history.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/widgets/widgets.dart';
 import '../../../l10n/app_localizations.dart';
@@ -61,6 +62,7 @@ class _SubscriptionsScreenState extends ConsumerState<SubscriptionsScreen> {
           children: [
             ScreenHeader(
               title: l10n.titleSubscriptions,
+              leading: const TabBackButton(),
               actions: [
                 IconButton.filled(
                   onPressed: _add,

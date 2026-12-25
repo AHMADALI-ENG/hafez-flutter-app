@@ -204,4 +204,43 @@ void main() {
       expect(h.store.data[LockStorageKeys.pinHash], startsWith('v1:5:'));
     });
   });
+
+  group('back navigation (step by step)', () {
+    testWidgets('onboarding pages and the splash, one step at a time',
+        (tester) async {
+      await pumpRouter(tester, initialLocation: AppRoutes.splash);
+      await tapText(tester, 'Get Started');
+      await tapText(tester, 'Next');
+      expect(find.text('2 of 3'), findsOneWidget);
+
+      await tester.tap(find.byTooltip('Back'));
+      await tester.pumpAndSettle();
+      expect(find.text('1 of 3'), findsOneWidget);
+
+      await tester.tap(find.byTooltip('Back'));
+      await tester.pumpAndSettle();
+      expect(find.text('Get Started'), findsOneWidget);
+    });
+
+    testWidgets('welcome goes back to onboarding, not to the start',
+        (tester) async {
+      await pumpRouter(tester, initialLocation: AppRoutes.onboarding);
+      await tapText(tester, 'Skip');
+      expect(find.text('Welcome to Hafiz'), findsOneWidget);
+
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(find.text('1 of 3'), findsOneWidget);
+    });
+
+    testWidgets('the PIN offer goes back to welcome', (tester) async {
+      await pumpRouter(tester, initialLocation: AppRoutes.welcome);
+      await tapText(tester, 'Continue as Guest');
+      expect(find.text('Protect your data'), findsOneWidget);
+
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(find.text('Welcome to Hafiz'), findsOneWidget);
+    });
+  });
 }

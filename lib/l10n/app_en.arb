@@ -243,5 +243,14 @@
         "type": "int"
       }
     }
-  }
+  },
+  "navSettings": "Settings",
+  "titleSettings": "Settings",
+  "appearance": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "securityRowSubtitle": "App lock, PIN and biometrics",
+  "moreSettingsSoon": "More settings arrive in upcoming updates.",
+  "reportsCardSubtitle": "See where your money goes"
 }

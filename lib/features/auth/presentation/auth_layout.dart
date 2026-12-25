@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -101,7 +103,8 @@ class AuthLayout extends StatelessWidget {
             HafizButton(
               label: l10n.continueAsGuest,
               variant: HafizButtonVariant.outline,
-              onPressed: () => context.go(AppRoutes.securePrompt),
+              onPressed: () =>
+                  unawaited(context.push<void>(AppRoutes.securePrompt)),
             ),
           ],
         ),

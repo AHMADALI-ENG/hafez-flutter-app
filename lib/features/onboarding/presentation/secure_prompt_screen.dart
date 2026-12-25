@@ -28,6 +28,7 @@ class SecurePromptScreen extends ConsumerWidget {
     final cs = context.colors;
 
     return Scaffold(
+      appBar: AppBar(),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(Gaps.section),

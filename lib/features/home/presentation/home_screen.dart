@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../app/routes.dart';
+import '../../../app/tab_history.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_theme.dart';
@@ -40,7 +41,10 @@ class HomeScreen extends ConsumerWidget {
         child: ListView(
           padding: const EdgeInsets.only(bottom: Gaps.section),
           children: [
-            ScreenHeader(title: l10n.titleHome),
+            ScreenHeader(
+              title: l10n.titleHome,
+              leading: const TabBackButton(),
+            ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: Gaps.pageMargin),
               child: summary.when(
@@ -55,6 +59,41 @@ class HomeScreen extends ConsumerWidget {
                   ),
                 ),
                 data: (s) => _SummaryCard(summary: s),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                Gaps.pageMargin,
+                Gaps.lg,
+                Gaps.pageMargin,
+                0,
+              ),
+              child: HafizCard(
+                onTap: () => unawaited(context.push<void>(AppRoutes.reports)),
+                child: Row(
+                  children: [
+                    Icon(Icons.pie_chart_outline, color: context.colors.primary),
+                    const SizedBox(width: Gaps.md),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            l10n.titleReports,
+                            style: context.text.titleMedium,
+                          ),
+                          Text(
+                            l10n.reportsCardSubtitle,
+                            style: context.text.bodySmall?.copyWith(
+                              color: context.colors.onSurfaceVariant,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const Icon(Icons.chevron_right),
+                  ],
+                ),
               ),
             ),
             if (list != null && list.isEmpty)
@@ -89,7 +128,12 @@ class HomeScreen extends ConsumerWidget {
                       ),
                     ),
                     TextButton(
-                      onPressed: () => context.go(AppRoutes.subscriptions),
+                      onPressed: () {
+                        ref
+                            .read(tabHistoryProvider.notifier)
+                            .visit(from: 0, to: 1);
+                        context.go(AppRoutes.subscriptions);
+                      },
                       child: Text(l10n.seeAll),
                     ),
                   ],
@@ -111,21 +155,6 @@ class HomeScreen extends ConsumerWidget {
                   ),
                 ),
             ],
-            Padding(
-              padding: const EdgeInsets.all(Gaps.pageMargin),
-              // Temporary: Settings (which will hold this) comes later.
-              child: Align(
-                alignment: AlignmentDirectional.centerStart,
-                child: HafizButton(
-                  label: l10n.securityTitle,
-                  icon: Icons.lock_outline,
-                  variant: HafizButtonVariant.tonal,
-                  expand: false,
-                  onPressed: () =>
-                      unawaited(context.push<void>(AppRoutes.security)),
-                ),
-              ),
-            ),
           ],
         ),
       ),

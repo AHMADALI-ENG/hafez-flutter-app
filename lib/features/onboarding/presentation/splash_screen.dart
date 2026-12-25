@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -69,7 +71,8 @@ class SplashScreen extends StatelessWidget {
               HafizButton(
                 label: l10n.getStarted,
                 icon: Icons.arrow_forward,
-                onPressed: () => context.go(AppRoutes.onboarding),
+                onPressed: () =>
+                    unawaited(context.push<void>(AppRoutes.onboarding)),
               ),
             ],
           ),

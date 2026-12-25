@@ -1,16 +1,24 @@
-# hafiz
+# Hafez (حافظ) — Subscription & Recurring Expense Manager
 
-A new Flutter project.
+> 🚧 **Status: Work in Progress** — This project is currently under active development and structured for future Google Play deployment.
 
-## Getting Started
+**Hafez (حافظ)** is a cross-platform mobile application designed to help users track, manage, and organize their subscriptions and recurring expenses in one place.
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- **Mobile Frontend:** Flutter & Dart
+- **Backend API:** PHP Laravel
+- **Database:** PostgreSQL
+- **Architecture:** Modular multi-screen mobile design (planned 22 screens)
 
-A few resources to get you started if this is your first Flutter project:
+## Roadmap
+- [x] Project architecture & initial setup
+- [ ] Complete core UI screens & navigation flows
+- [ ] Backend API integration (Laravel & PostgreSQL)
+- [ ] Subscription reminders & expense analytics
+- [ ] Testing & Google Play Store preparation
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Security Note
+Sensitive environment variables (`.env` files) and configuration keys are excluded from version control via `.gitignore`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+**Ahmad Al Ali** — Software and Information Systems Engineer | Flutter Mobile Developer

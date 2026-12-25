@@ -14,6 +14,18 @@ abstract final class AppRoutes {
   static const String subscriptions = '/subscriptions';
   static const String calendar = '/calendar';
   static const String budget = '/budget';
+  static const String settings = '/settings';
+
+  /// Bottom-bar order. Reports is NOT a tab: it opens full screen.
+  static const List<String> tabPaths = <String>[
+    home,
+    subscriptions,
+    calendar,
+    budget,
+    settings,
+  ];
+
+  /// Full-screen (opened from Home).
   static const String reports = '/reports';
 
   // Subscriptions (full-screen, outside the tab bar)
